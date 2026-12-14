@@ -1,0 +1,8 @@
+# Smart Campus Database Configuration
+# Copy this file to db.properties and update for your local MySQL setup.
+db.type=mysql
+db.host=localhost
+db.port=3306
+db.name=smart_campus_db
+db.user=YOUR_MYSQL_USERNAME
+db.password=YOUR_MYSQL_PASSWORD
